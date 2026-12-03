@@ -37,14 +37,14 @@ class NotificationItem extends StatelessWidget {
         children: [
           CircleAvatar(
             radius: 22.r,
-            backgroundColor: AppColors.facebookBlue.withOpacity(0.15),
+            backgroundColor: AppColors.burgundy.withValues(alpha: 0.15),
             backgroundImage: (avatarAsset != null && avatarAsset!.trim().isNotEmpty)
                 ? AssetImage(avatarAsset!)
                 : null,
             child: (avatarAsset == null || avatarAsset!.trim().isEmpty)
                 ? Icon(
                     Icons.notifications,
-                    color: AppColors.facebookBlue,
+                    color: AppColors.burgundy,
                     size: 22.sp,
                   )
                 : null,
@@ -65,7 +65,7 @@ class NotificationItem extends StatelessWidget {
                   text: 'Posted: $post',
                   fontSize: 12.5,
                   fontWeight: FontWeight.w600,
-                  color: AppColors.facebookBlue,
+                  color: AppColors.burgundy,
                 ),
                 SizedBox(height: 4.h),
                 CustomText(

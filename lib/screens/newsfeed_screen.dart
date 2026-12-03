@@ -1,12 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 import '../widgets/newsfeed_card.dart';
 
-// The newsfeed: a list of two posts.
-// TODO: Post 1 is YOUR post. Replace 'Your Name' with your own name
-// and write your own post text.
-// TODO: Post 2 is by a CLASSMATE you pick. Replace "Classmate's Name"
-// with their name and write their post text.
-
 class Post {
   Post({
     required this.authorName,
@@ -23,7 +17,6 @@ class Post {
   int likes;
   final String? avatarAsset;
   final String? imageAsset;
-  
 }
 
 class NewsFeedScreen extends StatefulWidget {
@@ -38,21 +31,82 @@ class _NewsFeedScreenState extends State<NewsFeedScreen> {
     Post(
       authorName: 'Justin Mae Zipagan',
       date: 'September 29',
-      text: 'HBD to me! I am now officially 20 years old! 🎉🎂',
+      text: 'HBD to me! Celebration post and fresh goals ahead.',
       likes: 168,
       avatarAsset: 'assets/icons/justin_maee.png',
       imageAsset: null,
     ),
     Post(
-      authorName: "Charley Marie",
+      authorName: 'Charley Marie',
       date: 'December 2',
-      text: 'Kicking off the holiday season!',
+      text: 'Kicking off the holiday season with lights and coffee!',
       likes: 900,
-      // TODO: Add an image file named post_image.png to assets/images/,
-      // or change this path to your own image. If the file is missing,
-      // the card shows a grey placeholder instead of crashing.
       avatarAsset: 'assets/icons/charley_marie.jpg',
       imageAsset: 'assets/images/holiday.webp',
+    ),
+    Post(
+      authorName: 'Alex Santos',
+      date: 'December 1',
+      text: 'sana bakasyon naaaa.',
+      likes: 84,
+      avatarAsset: 'assets/icons/alex.jpg',
+      imageAsset: null,
+    ),
+    Post(
+      authorName: 'Bea Villanueva',
+      date: 'November 30',
+      text: 'love it here',
+      likes: 112,
+      avatarAsset: 'assets/icons/bea.jpg',
+      imageAsset: 'assets/images/cafe.jpg',
+    ),
+    Post(
+      authorName: 'Marco Reyes',
+      date: 'November 28',
+      text: 'cofee?.',
+      likes: 65,
+      avatarAsset: 'assets/icons/marco.jpg',
+      imageAsset: 'assets/images/cofee.jpg',
+    ),
+    Post(
+      authorName: 'Trisha Mendoza',
+      date: 'November 26',
+      text: 'What a view!',
+      likes: 143,
+      avatarAsset: 'assets/icons/trisha.jpg',
+      imageAsset: 'assets/images/view.jpg',
+    ),
+    Post(
+      authorName: 'Daniel Cruz',
+      date: 'November 24',
+      text: 'Weekend study setup with iced matcha and notes.',
+      likes: 205,
+      avatarAsset: 'assets/icons/daniel.jpg',
+      imageAsset: null,
+    ),
+    Post(
+      authorName: 'Camille Navarro',
+      date: 'November 21',
+      text: 'with bff',
+      likes: 57,
+      avatarAsset: 'assets/icons/camille.jpg',
+      imageAsset: 'assets/images/bff.jpg',
+    ),
+    Post(
+      authorName: 'Paolo Bautista',
+      date: 'November 18',
+      text: 'pasadong midterms sanaa.',
+      likes: 98,
+      avatarAsset: 'assets/icons/paolo.jpg',
+      imageAsset: null,
+    ),
+    Post(
+      authorName: 'Sofia Lim',
+      date: 'November 15',
+      text: 'LF Iphone 18 Pro Max',
+      likes: 176,
+      avatarAsset: 'assets/icons/sofia.jpg',
+      imageAsset: null,
     ),
   ];
 

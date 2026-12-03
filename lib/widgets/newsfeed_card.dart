@@ -29,11 +29,11 @@ class NewsFeedCard extends StatelessWidget {
   final String? avatarAsset;
   final VoidCallback onLike;
 
-  
-
   @override
   Widget build(BuildContext context) {
     final bool hasAvatar = avatarAsset != null && avatarAsset!.trim().isNotEmpty;
+    final bool hasImage = imageAsset != null && imageAsset!.trim().isNotEmpty;
+
     return Card(
       margin: EdgeInsets.symmetric(vertical: 8.h, horizontal: 8.w),
       color: AppColors.white,
@@ -45,14 +45,18 @@ class NewsFeedCard extends StatelessWidget {
             // Avatar, name, and date.
             Row(
               children: [
-                // TODO (Enhancement 2): Use or change the avatar for the
-                // user profile image. Replace the icon below with a
-                // CircleAvatar using an AssetImage or NetworkImage.
                 CircleAvatar(
-                    radius: 20.r,
-                    backgroundColor: AppColors.lightGrey,
-                    backgroundImage: hasAvatar ? AssetImage(avatarAsset!) : null,
-                  ),
+                  radius: 20.r,
+                  backgroundColor: AppColors.burgundyLight,
+                  backgroundImage: hasAvatar ? AssetImage(avatarAsset!) : null,
+                  child: !hasAvatar
+                      ? Icon(
+                          Icons.person,
+                          color: AppColors.burgundy,
+                          size: 20.sp,
+                        )
+                      : null,
+                ),
                 SizedBox(width: 10.w),
                 Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
@@ -75,13 +79,8 @@ class NewsFeedCard extends StatelessWidget {
             SizedBox(height: 10.h),
             // Post text.
             CustomText(text: text),
-            SizedBox(height: 10.h),
-            // Post image, shown only when the post has one.
-            // TODO (Enhancement 1): Use a widget for the area of images.
-            // The Image widget shows the image only when imageAsset
-            // is not null. See: Image class, widgets library, Dart API.
-            // If the image file is missing, a grey placeholder shows.
-            if (imageAsset != null)
+            if (hasImage) ...[
+              SizedBox(height: 10.h),
               ClipRRect(
                 borderRadius: BorderRadius.circular(8.r),
                 child: Image.asset(
@@ -103,13 +102,14 @@ class NewsFeedCard extends StatelessWidget {
                   },
                 ),
               ),
+            ],
             SizedBox(height: 10.h),
             // Likes, comments, and shares.
             Row(
               children: [
                 const Icon(
                   Icons.thumb_up,
-                  color: AppColors.facebookBlue,
+                  color: AppColors.burgundy,
                   size: 18,
                 ),
                 SizedBox(width: 4.w),
@@ -124,9 +124,6 @@ class NewsFeedCard extends StatelessWidget {
             ),
             const Divider(),
             // Like, Comment, and Share buttons.
-            // TODO (Enhancement 3): Change the like and comment icon
-            // buttons into widget-based buttons. They are already
-            // widgets below; style them to match the example output.
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceEvenly,
               children: [
