@@ -4,6 +4,7 @@ import '../constants.dart';
 import '../widgets/custom_text.dart';
 import 'newsfeed_screen.dart';
 import 'notification_screen.dart';
+import 'profile_screen.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -26,7 +27,7 @@ class _HomeScreenState extends State<HomeScreen> {
     NewsFeedScreen(),
     NotificationScreen(),
     _ExploreTab(),
-    _ProfileTab(),
+    ProfileScreen(),
   ];
 
   void _onItemTapped(int index) {
@@ -108,41 +109,6 @@ class _ExploreTab extends StatelessWidget {
           SizedBox(height: 6.h),
           const CustomText(
             text: 'Discover campus updates, posts, and community highlights.',
-            color: AppColors.grey,
-          ),
-        ],
-      ),
-    );
-  }
-}
-
-class _ProfileTab extends StatelessWidget {
-  const _ProfileTab();
-
-  @override
-  Widget build(BuildContext context) {
-    return Container(
-      color: AppColors.background,
-      alignment: Alignment.center,
-      padding: EdgeInsets.all(20.w),
-      child: Column(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          CircleAvatar(
-            radius: 38.r,
-            backgroundColor: AppColors.burgundyLight,
-            child: Icon(Icons.person, size: 40.sp, color: AppColors.burgundy),
-          ),
-          SizedBox(height: 12.h),
-          CustomText(
-            text: 'Justin Mae Zipagan',
-            fontSize: 18,
-            fontWeight: FontWeight.bold,
-            color: AppColors.black,
-          ),
-          SizedBox(height: 4.h),
-          const CustomText(
-            text: 'JustInFeed Member',
             color: AppColors.grey,
           ),
         ],

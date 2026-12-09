@@ -1,6 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 import '../constants.dart';
-import '../widgets/notification.dart';
+import '../widgets/custom_info.dart';
 
 class _NotificationEntry {
   const _NotificationEntry({
@@ -192,12 +192,12 @@ class NotificationScreen extends StatelessWidget {
         itemCount: _notifications.length,
         itemBuilder: (context, index) {
           final item = _notifications[index];
-          return NotificationItem(
+          return CustomInformation(
             name: item.name,
             post: item.post,
             description: item.description,
             timeAgo: item.timeAgo,
-            avatarAsset: item.avatarAsset,
+            imageUrl: item.avatarAsset,
           );
         },
       ),

@@ -1,5 +1,5 @@
 import 'package:material_ui/material_ui.dart';
-import '../widgets/newsfeed_card.dart';
+import '../widgets/post_card.dart';
 
 class Post {
   Post({
@@ -122,13 +122,13 @@ class _NewsFeedScreenState extends State<NewsFeedScreen> {
       itemCount: _posts.length,
       itemBuilder: (context, index) {
         final post = _posts[index];
-        return NewsFeedCard(
-          authorName: post.authorName,
+        return PostCard(
+          userName: post.authorName,
           date: post.date,
-          text: post.text,
-          likes: post.likes,
-          avatarAsset: post.avatarAsset,
-          imageAsset: post.imageAsset,
+          postContent: post.text,
+          numOfLikes: post.likes,
+          profileImageUrl: post.avatarAsset,
+          imageUrl: post.imageAsset,
           onLike: () => _likePost(index),
         );
       },
