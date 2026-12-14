@@ -1,14 +1,5 @@
 # zipagan_mobprog — JustInFeed
 
-In a real newsfeed, not every post has a picture, some posts are just plain text, while others include a photo. If we always put an `Image.asset` widget insidde `newsfeed_card.dart` without checking first, text-only posts would either show a brokewn image error or leave a big blank gap in the card.
-`String? imageAsset` (Nullable String): Putting a question mark (`?`) after `String` tells Dart that `imageAsset` is allowed to be `null` (empty). So for my post, which only has text, I can pass `imageAsset: null`. For my classmate's post that has a photo, I pass the file path (`'assets/images/holiday.webp'`).
-
-
-Lab Activity 2: JustInFeed Enhancements
-
-
-I find this activity challenging, but I also managed to do it. For the implemented enhancements, it took me a lot of thinking on how I can do it, but here's what I did to manage it:
-
 1. Dynamic NewsFeed and Conditional Image Rendering (`newsfeed_screen.dart`, `newsfeed_card.dart`)
 - I built a dynamic list of 10 posts rendered using `ListView.builder` with `NewsFeedCard`.
 - I displayed custom profile avatars, author names, post dates, post text, and interactive like counters on every post.
@@ -29,4 +20,3 @@ I find this activity challenging, but I also managed to do it. For the implement
 6. Dynamic Scrollable Notifications (`notification_screen.dart`, `notification.dart`)
 - I implemented a scrollable list of 20 personalized notifications using `ListView.builder` and `NotificationItem`, featuring friend comments and reactions tied to posts in the feed.
 
-It's not easy for me to address all of this because I'm really not into coding, but I think it will help me sooner with my career.
